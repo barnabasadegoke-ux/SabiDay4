@@ -27,10 +27,10 @@ resetBtn.addEventListener("click", () => {
     color()
 });
 function color() {
- if(display.textContent > 0){
+ if(count > 0){
     counter.style.borderColor = "green";
     
-}else if(display.textContent < 0){
+}else if(count < 0){
     counter.style.borderColor = "red";
 }else{
     counter.style.borderColor = "blue";
